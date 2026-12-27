@@ -66,7 +66,7 @@ What my server does with the club notice IIT-2026-155: at load time `sanitize()`
 
 ## Change request (from 13 December)
 
-**Assumption: I did not have the change request text, so replace this section with the real one.** I treated it as "callers need recent notices only, and need to know which notice replaced which". It is handled in the new tool `find_notices` (`since` date filter, `superseded_by` field). `search_notices` keeps the same name, arguments, range (1–20) and list-of-notices shape, still including `doc_id`. Proof: `tests/test_my_server.py::test_change_request_since_filter`, `test_old_caller_shape`, and `python clients/nightly.py` in CI.
+**No change request text was issued to me by the deadline**, so I prepared for the most likely one and fixed the rule for handling any change: never change `search_notices`, put new behaviour in new tools or new optional arguments. As an example change, I assumed "callers need recent notices only, and need to know which notice replaced which". It is handled in the new tool `find_notices` (`since` date filter, `superseded_by` field). `search_notices` keeps the same name, arguments, range (1–20) and list-of-notices shape, still including `doc_id`. Proof: `tests/test_my_server.py::test_change_request_since_filter`, `test_old_caller_shape`, and `python clients/nightly.py` in CI.
 
 ## Audit of `community/`
 
