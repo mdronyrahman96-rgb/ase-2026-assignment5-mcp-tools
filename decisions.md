@@ -2,7 +2,7 @@
 
 Name: Md. Rony Rahman
 Roll: BSSE 1509
-Repository URL: <add after creating the repo from the template>
+Repository URL: https://github.com/mdronyrahman58-creator/ase-2026-assignment5-mcp-tools
 
 ## My card
 
